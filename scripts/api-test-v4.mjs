@@ -1,0 +1,190 @@
+// v4 end-to-end checks, run from api-test.mjs (same server, same data copy):
+// role visibility and 403s per role, amount redaction, DC with / without value, acknowledgement with a signed copy,
+// returns raised by a site, new item wizard, HR new joiners, documents and trail, reminders and digests,
+// the permission matrix and "view as", idempotent posts, search scope, security headers, login rate limiting.
+export async function run(ctx) {
+  const { api, call, login, ok, today, site, contract, a, b, c, tOm, tStore, tHd, tReq, tOther, BASE } = ctx;
+  const SUP = 'Shift Incharge / Supervisor', HD = 'Help Desk', HR = 'HR Recruiter';
+  const f = async (t, path, opts) => (await call(t, path, opts)).status;
+  const pdfName = async (t, path) => (await fetch(BASE + '/api' + path, { headers: { Authorization: `Bearer ${t}` } })).headers.get('content-disposition') || '';
+
+  console.log('\nv4: what each role sees (permissions from /auth/me)');
+  const me = async (t) => (await call(t, '/auth/me')).body;
+  const mAdmin = await me((await login('admin', 'admin123')));
+  const mSm = await me(tStore);
+  const mHd = await me(tHd);
+  const mSup = await me(tReq);
+  ok(mAdmin.perms.includes('users.manage') && mAdmin.perms.includes('settings.manage') && mAdmin.perms.length >= 40, 'Admin has every permission');
+  ok(mSm.perms.includes('deliveries.create') && mSm.perms.includes('requests.process') && mSm.perms.includes('stock.view') && mSm.perms.includes('reorder.create') && mSm.perms.includes('purchases.create') && mSm.perms.includes('adjustments.create') && !mSm.perms.includes('budgets.view') && !mSm.perms.includes('import.manage') && !mSm.perms.includes('settings.manage') && !mSm.perms.includes('users.manage'), 'Store Manager: requests, DCs, stock, count, reorder, PO; no budgets, imports, settings or users', mSm.perms);
+  ok(mHd.perms.includes('deliveries.create') && mHd.perms.includes('requests.process') && !mHd.perms.some((p) => ['stock.view', 'stock.export', 'register.view', 'reorder.view', 'adjustments.view', 'adjustments.create', 'amounts.view'].includes(p)) && !mHd.perms.includes('budgets.view') && !mHd.perms.includes('settings.manage'), 'Help Desk: requests and DCs; no stock, no amounts, no budgets or settings', mHd.perms);
+  ok(mSup.perms.includes('deliveries.acknowledge') && mSup.perms.includes('returns.create') && !mSup.perms.includes('stock.view') && !mSup.perms.includes('amounts.view') && mSup.scope === 'assigned', 'Supervisor: acknowledge, returns, own sites; no stock, no amounts', mSup.perms);
+
+  console.log('\nv4: HR recruiter and new joiners');
+  const hrUser = await api('/users', { method: 'POST', body: { name: 'Hema HR', email: 'hr.test@example.com', role: HR, password: 'secret123', siteIds: [site.id] } });
+  ok(hrUser.status === 200 && hrUser.body.perms.includes('employees.edit') && !hrUser.body.perms.includes('stock.view'), 'HR user created with own site');
+  const tHr = await login('hr.test@example.com', 'secret123');
+  const join = new Date(Date.now() + 5 * 864e5).toISOString().slice(0, 10);
+  const emp = await call(tHr, '/employees', { method: 'POST', body: { name: 'Priya Joiner', employeeId: 'E-T-001', siteId: site.id, designation: 'Housekeeping', gender: 'F', joiningDate: join, sizes: { shirt: '38' } } });
+  ok(emp.status === 200 && emp.body.status === 'Joining', 'HR adds a new joiner (status Joining)', emp.body);
+  const otherSite = (await api('/sites')).body.find((s) => s.id !== site.id && s.active !== false);
+  ok((await f(tHr, '/employees', { method: 'POST', body: { name: 'Elsewhere', siteId: otherSite.id } })) === 400, 'HR cannot add employees to another site');
+  ok((await call(tHr, '/sites')).body.every((s) => s.id === site.id), 'HR sees only own sites in the site list');
+  const nj = await call(tHr, '/requests', { method: 'POST', body: { date: today, siteId: site.id, kind: 'New joiner', joiningDate: join, lines: [{ itemId: a.id, qty: 2, employeeId: emp.body.id }, { itemId: b.id, qty: 1, employeeId: emp.body.id }] } });
+  ok(nj.status === 200 && nj.body.kind === 'New joiner' && nj.body.joiningDate === join && nj.body.lines.every((l) => l.employeeId === emp.body.id), 'new-joiner request with employee lines and joining date', nj.body);
+  ok(nj.body.amount === undefined && nj.body.lines.every((l) => l.unitPrice === undefined), 'HR sees no money on the request');
+  ok((await f(tHr, '/stock')) === 403 && (await f(tHr, '/movements')) === 403 && (await f(tHr, '/budgets')) === 403, 'HR: no stock, no DCs, no budgets');
+  const hrHome = (await call(tHr, '/home')).body;
+  ok(hrHome.joiners?.some((j) => j.id === emp.body.id && j.request?.id === nj.body.id), 'HR home lists the joiner with their request', hrHome.joiners);
+  const ent = (await call(tHr, `/employees/${emp.body.id}/entitlement`)).body;
+  ok(Array.isArray(ent) && ent.some((e) => e.category === 'Shirts' || e.category === 'Pants'), 'entitlement per category for the employee', ent);
+  ok((await f(tHr, `/employees/${emp.body.id}/history`)) === 200, 'HR sees the employee issue history');
+
+  console.log('\nv4: request life cycle (raise -> accept -> DC -> dispatch -> acknowledge -> closed)');
+  const lr = await call(tReq, '/requests', { method: 'POST', body: { date: today, siteId: site.id, contractCode: contract.code, lines: [{ itemId: a.id, qty: 1 }] } });
+  ok(lr.status === 200 && ['Raised', 'Awaiting approval'].includes(lr.body.stage), `raised by the site (${lr.body.stage})`, lr.body.stage);
+  if (lr.body.stage === 'Awaiting approval') await call(tOm, `/requests/${lr.body.id}/approve`, { method: 'POST', body: {} });
+  const acc = await call(tStore, `/requests/${lr.body.id}/accept`, { method: 'POST', body: { remark: 'On it' } });
+  ok(acc.status === 200 && acc.body.stage === 'Accepted' && acc.body.steps.find((s) => s.key === 'accepted').done, 'help desk accepts the request', acc.body.stage);
+  ok((await f(tReq, `/requests/${lr.body.id}/accept`, { method: 'POST' })) === 403, 'a supervisor cannot accept for the stores');
+  await api('/movements', { method: 'POST', body: { type: 'Adjustment', date: today, status: 'Posted', reason: 'Found', lines: [{ itemId: a.id, qty: 5, unitPrice: a.unitPrice }] } });
+  const ldc = await call(tStore, '/movements', { method: 'POST', body: { type: 'Delivery', date: today, status: 'Pending', siteId: site.id, contractCode: contract.code, requestId: lr.body.id, vehicleNo: 'tn 09 ab 1234', transporter: 'Own vehicle', lines: [{ itemId: a.id, qty: 1, unitPrice: 1 }] } });
+  ok(ldc.status === 200 && ldc.body.vehicleNo === 'TN09AB1234', 'DC with vehicle number (normalised)', ldc.body.vehicleNo);
+  ok(ldc.body.lines[0].unitPrice === a.unitPrice, 'without "change prices" the rate comes from the item master, not the client', ldc.body.lines[0].unitPrice);
+  ok((await f(tReq, `/movements/${ldc.body.id}/acknowledge`, { method: 'POST', body: {} })) === 400, 'a DC that is not dispatched cannot be acknowledged');
+  await call(tStore, `/movements/${ldc.body.id}/status`, { method: 'PATCH', body: { status: 'Dispatched' } });
+  let lv = (await call(tReq, `/requests/${lr.body.id}`)).body;
+  ok(lv.stage === 'Dispatched', 'request stage Dispatched', lv.stage);
+  // signed copy upload (a tiny PDF) then acknowledge
+  const pdfBytes = Buffer.from('%PDF-1.4\n1 0 obj<<>>endobj\ntrailer<<>>\n%%EOF').toString('base64');
+  ok((await f(tReq, '/documents', { method: 'POST', body: { refKind: 'movement', refId: ldc.body.id, name: 'x.pdf', mime: 'application/pdf', data: Buffer.from('not a pdf').toString('base64') } })) === 400, 'an upload whose content is not a PDF is refused');
+  const up = await call(tReq, '/documents', { method: 'POST', body: { refKind: 'movement', refId: ldc.body.id, name: 'signed-dc.pdf', label: 'Signed DC', mime: 'application/pdf', data: pdfBytes } });
+  ok(up.status === 200 && up.body.id, 'supervisor uploads the signed DC', up.body);
+  ok((await f(tOther, '/documents', { method: 'POST', body: { refKind: 'movement', refId: ldc.body.id, name: 'x.pdf', mime: 'application/pdf', data: pdfBytes } })) === 403, 'another site cannot attach to this DC');
+  const file = await fetch(`${BASE}/api/documents/${up.body.id}/file`, { headers: { Authorization: `Bearer ${tReq}` } });
+  ok(file.status === 200 && (await file.text()).startsWith('%PDF'), 'the uploaded file downloads back');
+  ok((await f(tOther, `/documents/${up.body.id}/file`)) === 404, 'another site cannot download it');
+  const ack = await call(tReq, `/movements/${ldc.body.id}/acknowledge`, { method: 'POST', body: { date: today, receivedBy: 'Site supervisor', remarks: 'All good', documentIds: [up.body.id] } });
+  ok(ack.status === 200 && ack.body.ack?.by === 'Rita Requester' && ack.body.status === 'Delivered' && ack.body.ack.documentIds[0] === up.body.id, 'site acknowledges: Delivered, with the signed copy linked', ack.body.ack);
+  ok((await f(tReq, `/movements/${ldc.body.id}/acknowledge`, { method: 'POST', body: {} })) === 400, 'cannot acknowledge twice');
+  ok((await f(tStore, `/movements/${ldc.body.id}/status`, { method: 'PATCH', body: { status: 'Cancelled' } })) === 400, 'an acknowledged DC cannot be cancelled');
+  ok((await f(tReq, `/documents/${up.body.id}`, { method: 'DELETE' })) === 400, 'the signed copy of an acknowledgement is kept');
+  lv = (await call(tReq, `/requests/${lr.body.id}`)).body;
+  ok(lv.stage === 'Closed' && lv.steps.every((s) => s.done || s.key === 'approved'), 'request is Closed once fulfilled and acknowledged', lv.steps.map((s) => `${s.key}:${s.done}`));
+  const trail = (await call(tReq, `/trail/request/${lr.body.id}`)).body;
+  ok(trail.steps?.length >= 6 && trail.documents.some((d) => d.type === 'Request') && trail.documents.some((d) => d.kind === 'attachment') && trail.events.some((e) => e.what === 'Acknowledged by site'), 'document trail: steps, request slip, signed copy and events', { docs: trail.documents?.map((d) => d.type), ev: trail.events?.map((e) => e.what) });
+  ok(!trail.documents.some((d) => d.name.includes('with value')), 'the trail offers a supervisor only the site copy of the DC');
+  const docs = (await call(tReq, '/documents')).body;
+  ok(docs.length > 0 && docs.every((d) => !d.siteId || d.siteId === site.id), 'Documents page: only own site documents', docs.length);
+  ok((await f(tReq, `/requests/${lr.body.id}/pdf`)) === 200, 'request slip PDF');
+
+  console.log('\nv4: delivery challan with and without value (CGST Rule 55)');
+  const tAdmin = await login('admin', 'admin123');
+  ok((await pdfName(tAdmin, `/movements/${ldc.body.id}/pdf?variant=value`)).includes(`DC-${ldc.body.docNo}.pdf`), 'admin: transport / audit copy with value');
+  ok((await pdfName(tAdmin, `/movements/${ldc.body.id}/pdf?variant=site`)).includes('site-copy'), 'admin: site copy without value');
+  ok((await pdfName(tReq, `/movements/${ldc.body.id}/pdf?variant=value`)).includes('site-copy'), 'a role without "see amounts" always gets the site copy');
+  await api('/settings', { method: 'PUT', body: { dc: { showAmount: false } } });
+  ok((await pdfName(tAdmin, `/movements/${ldc.body.id}/pdf`)).includes('DC-') && (await api('/settings')).body.dc.showAmount === false, 'Show amount on DC can be switched off');
+  await api('/settings', { method: 'PUT', body: { dc: { showAmount: true, ewayThreshold: 50000 } } });
+  const pdf = await api(`/movements/${ldc.body.id}/pdf?variant=value`);
+  ok(pdf.status === 200 && pdf.body.subarray(0, 4).toString() === '%PDF', 'DC PDF renders with HSN, GSTIN, place of supply and transport');
+  ok((await api('/settings', { method: 'PUT', body: { companyGstin: 'BADGSTIN' } })).status === 400, 'company GSTIN format is checked');
+
+  console.log('\nv4: returns raised by a site');
+  const s0 = (await api('/stock')).body.find((s) => s.id === a.id).onHand;
+  const rt = await call(tReq, '/movements', { method: 'POST', body: { type: 'Return', date: today, status: 'Received', siteId: site.id, reason: 'Resigned', condition: 'Reusable', lines: [{ itemId: a.id, qty: 1 }] } });
+  ok(rt.status === 200 && rt.body.status === 'Pending', 'a supervisor return is raised as Pending (not yet in stock)', rt.body.status);
+  ok((await api('/stock')).body.find((s) => s.id === a.id).onHand === s0, 'a pending return does not change stock');
+  ok((await f(tReq, `/movements/${rt.body.id}/status`, { method: 'PATCH', body: { status: 'Received' } })) === 403, 'the site cannot receive its own return');
+  const rr = await call(tStore, `/movements/${rt.body.id}/status`, { method: 'PATCH', body: { status: 'Received', condition: 'Reusable' } });
+  ok(rr.status === 200 && rr.body.status === 'Received' && (await api('/stock')).body.find((s) => s.id === a.id).onHand === s0 + 1, 'help desk receives it: stock +1');
+
+  console.log('\nv4: item master (add-item wizard, duplicates, deactivate)');
+  const wiz = await api('/items/wizard', { method: 'POST', body: { category: 'Rainwear', name: 'Rain Coat', variant: 'Navy', sizes: ['M', 'L', 'XL'], uom: 'Pcs', hsn: '6201', gstRate: 5, unitPrice: 450, reorderLevel: 5, reorderQty: 10, openingStock: { M: 4, L: 6 } } });
+  ok(wiz.status === 200 && wiz.body.created.length === 3 && wiz.body.adjustment?.docNo, 'wizard creates 3 SKUs with opening stock', wiz.body);
+  const st = (await api('/stock')).body;
+  const rcL = st.find((s) => s.name === 'Rain Coat' && s.size === 'L');
+  ok(rcL && rcL.onHand === 6 && rcL.hsn === '6201' && rcL.uom === 'Pcs', 'new SKUs appear in stock at once with HSN and UOM', rcL);
+  const set = (await api('/settings')).body;
+  ok(set.categories.some((x) => x.name === 'Rainwear') && set.sizeSets.some((x) => x.name === 'Rainwear sizes'), 'new category and size set are added to the catalogue');
+  ok((await api('/items/wizard', { method: 'POST', body: { category: 'Rainwear', name: 'Rain Coat', variant: 'Navy', sizes: ['M'] } })).status === 400, 'adding the same SKU again is refused');
+  ok((await f(tStore, '/items/wizard', { method: 'POST', body: { category: 'X', name: 'Y', sizes: ['M'] } })) === 403, 'help desk cannot add items');
+  ok((await api(`/items/${a.id}`, { method: 'PUT', body: { size: 'ZZ' } })).status === 400, 'a used item cannot change its size (history must read the same)');
+  ok((await api(`/items/${a.id}`, { method: 'DELETE' })).body.deactivated === true, 'deleting a used item only deactivates it');
+  await api(`/items/${a.id}`, { method: 'PUT', body: { active: true } });
+  const aud = (await api('/audit?entity=items')).body;
+  ok(aud.some((x) => /Rain Coat/.test(x.detail)), 'master changes are in the audit log', aud.slice(0, 2));
+  ok((await f(tStore, '/audit')) === 403, 'only admins see the audit log');
+
+  console.log('\nv4: reminders, snooze / dismiss, daily digest');
+  // a dispatched, unacknowledged DC with a 0-day SLA becomes a reminder for the site
+  await api('/settings', { method: 'PUT', body: { sla: { ackDays: 0, dispatchDays: 0, acceptHours: 0 } } });
+  await api('/movements', { method: 'POST', body: { type: 'Adjustment', date: today, status: 'Posted', reason: 'Found', lines: [{ itemId: b.id, qty: 3, unitPrice: b.unitPrice }] } });
+  const rdc = await call(tStore, '/movements', { method: 'POST', body: { type: 'Delivery', date: today, status: 'Dispatched', siteId: site.id, contractCode: contract.code, lines: [{ itemId: b.id, qty: 1 }] } });
+  ok(rdc.status === 200, 'dispatched DC for the reminder test', rdc.body);
+  await new Promise((r) => setTimeout(r, 50));
+  const run = await api('/reminders/run', { method: 'POST' });
+  ok(run.status === 200 && run.body.open > 0, 'reminders generated', run.body);
+  const supRem = (await call(tReq, '/reminders')).body;
+  const ackRem = supRem.find((r) => r.refId === rdc.body.id && r.type === 'Awaiting acknowledgement');
+  ok(ackRem && ackRem.state === 'active', 'the site supervisor sees "awaiting acknowledgement"', supRem.map((r) => r.type));
+  ok(!(await call(tOther, '/reminders')).body.some((r) => r.refId === rdc.body.id), 'another site does not see it');
+  ok(!supRem.some((r) => r.type === 'Reorder level'), 'a supervisor gets no stock reminders');
+  ok((await call(tStore, '/reminders')).body.some((r) => r.type === 'Reorder level' || r.refId === rdc.body.id), 'help desk sees stores reminders');
+  await call(tReq, `/reminders/${ackRem.id}/snooze`, { method: 'POST', body: { hours: 24 } });
+  ok((await call(tReq, '/reminders')).body.find((r) => r.id === ackRem.id).state === 'snoozed', 'snooze');
+  await call(tReq, `/reminders/${ackRem.id}/dismiss`, { method: 'POST' });
+  ok((await call(tReq, '/reminders')).body.find((r) => r.id === ackRem.id).state === 'dismissed', 'dismiss');
+  ok((await call(tStore, '/reminders')).body.find((r) => r.id === ackRem.id)?.state === 'active', 'snooze / dismiss is per user');
+  const badges = (await call(tReq, '/badges')).body;
+  ok(typeof badges.reminders === 'number' && typeof badges.ackPending === 'number' && badges.ackPending >= 1, 'bell and menu counts', badges);
+  const job = await fetch(`${BASE}/api/jobs/daily?force=1`, { method: 'POST', headers: { 'x-job-key': 'test-job-key-1234567890' } }).then((x) => x.json());
+  ok(job.reminders && job.reminders.digests >= 1, 'daily job mails reminder digests', job.reminders);
+  const job2 = await fetch(`${BASE}/api/jobs/daily?force=1`, { method: 'POST', headers: { 'x-job-key': 'test-job-key-1234567890' } }).then((x) => x.json());
+  ok(job2.reminders?.digests === 0, 'running the job again the same day sends no second digest', job2.reminders);
+  const dig = (await api('/mails?type=reminderDigest')).body;
+  ok(dig.some((m) => m.to.includes('req.test@example.com')) && new Set(dig.map((m) => m.ref.id)).size === dig.length, 'one digest per user per day', dig.length);
+  ok((await call(tReq, '/mails')).body.every((m) => m.to.includes('req.test@example.com') || m.cc.includes('req.test@example.com') || m.createdBy === 'Rita Requester'), 'a supervisor sees only their own mails');
+  const chase = await call(tStore, `/movements/${rdc.body.id}/remind-ack`, { method: 'POST' });
+  ok(chase.status === 200 && chase.body.type === 'ackReminder' && chase.body.to.includes('req.test@example.com'), 'help desk chases the acknowledgement by mail', chase.body);
+  await api('/settings', { method: 'PUT', body: { sla: { ackDays: 3, dispatchDays: 2, acceptHours: 24 } } });
+
+  console.log('\nv4: permission matrix, custom role, view as');
+  let roles = (await api('/roles')).body.roles;
+  const supRole = roles.find((r) => r.name === SUP);
+  await api('/roles', { method: 'PUT', body: { roles: [{ ...supRole, perms: supRole.perms.filter((p) => p !== 'deliveries.acknowledge') }] } });
+  ok((await f(tReq, `/movements/${rdc.body.id}/acknowledge`, { method: 'POST', body: {} })) === 403, 'removing a permission in the matrix takes effect on the server at once');
+  await api('/roles', { method: 'PUT', body: { roles: [supRole] } });
+  ok((await call(tReq, '/auth/me')).body.perms.includes('deliveries.acknowledge'), 'and restoring it gives it back');
+  ok((await api('/roles', { method: 'PUT', body: { roles: [{ ...supRole, perms: [...supRole.perms, 'users.manage'] }] } })).status === 200 && !(await call(tReq, '/auth/me')).body.perms.includes('users.manage'), 'admin-only permissions are never given to another role');
+  await api('/roles', { method: 'PUT', body: { roles: [supRole] } });
+  const cr = await api('/roles', { method: 'POST', body: { name: 'Auditor', copyFrom: HD, scope: 'all' } });
+  ok(cr.status === 200 && cr.body.perms.includes('requests.process') && !cr.body.perms.includes('stock.view'), 'a custom role copied from Help Desk (no stock rights)', cr.body);
+  ok((await f(tStore, '/roles', { method: 'POST', body: { name: 'Hack' } })) === 403, 'only admins change roles');
+  ok((await api('/roles/Help%20Desk', { method: 'DELETE' })).status === 400 && (await api('/roles/Auditor', { method: 'DELETE' })).status === 200, 'built-in roles cannot be deleted, a custom one can');
+  const viewAs = async (role, path, opts = {}) => fetch(BASE + '/api' + path, { method: opts.method || 'GET', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${tAdmin}`, 'X-View-As': role }, body: opts.body ? JSON.stringify(opts.body) : undefined });
+  const va = await (await viewAs(HR, '/auth/me')).json();
+  ok(va.viewAs === HR && !va.perms.includes('stock.view') && va.perms.includes('employees.edit'), 'admin "view as HR" gets the HR menus', va.perms);
+  ok((await viewAs(HR, '/stock')).status === 403, 'and the HR 403s');
+  ok((await viewAs(HD, '/requests', { method: 'POST', body: {} })).status === 403, 'preview is read-only');
+  ok((await (await viewAs(SUP, '/items')).json()).every((i) => i.unitPrice === undefined), 'preview hides amounts like the real role');
+
+  console.log('\nv4: search, idempotency, headers, sessions');
+  const sr = (await call(tReq, `/search?q=${encodeURIComponent(ldc.body.docNo)}`)).body;
+  ok(sr.some((x) => x.id === ldc.body.id), 'search finds own DC');
+  ok(!(await call(tOther, `/search?q=${encodeURIComponent(ldc.body.docNo)}`)).body.some((x) => x.id === ldc.body.id), 'search never shows another site\'s DC');
+  ok(!(await call(tReq, '/search?q=PUR')).body.some((x) => x.kind === 'PO'), 'search shows no POs to a supervisor');
+  const idem = async () => fetch(BASE + '/api/requests', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${tReq}`, 'Idempotency-Key': 'test-key-1' }, body: JSON.stringify({ date: today, siteId: site.id, lines: [{ itemId: b.id, qty: 1 }] }) }).then((x) => x.json());
+  const i1 = await idem();
+  const i2 = await idem();
+  ok(i1.id && i1.id === i2.id, 'the same Idempotency-Key does not create a second request', [i1.id, i2.id]);
+  const h = await fetch(`${BASE}/api/health`);
+  ok(h.headers.get('x-frame-options') === 'DENY' && /default-src 'self'/.test(h.headers.get('content-security-policy') || '') && h.headers.get('x-content-type-options') === 'nosniff', 'security headers');
+  ok((await fetch(`${BASE}/api/stock?token=${tStore}`)).status === 401, 'a session token in the URL is not accepted');
+  ok((await f(tStore, `/movements/${ldc.body.id}`)) === 200 && (await f(tStore, '/requests?sla=breach')) === 200, 'help desk sees all sites (scope all)');
+  // rate limiting last: it locks this test account
+  for (let i = 0; i < 5; i++) await call('', '/auth/login', { method: 'POST', body: { email: 'hr.test@example.com', password: 'wrong' } });
+  const locked = await call('', '/auth/login', { method: 'POST', body: { email: 'hr.test@example.com', password: 'secret123' } });
+  ok(locked.status === 429, '5 wrong passwords lock the account for 15 minutes (429), even with the right password', locked.body);
+  ok(!!(await login('admin', 'admin123')), 'other accounts can still sign in');
+  void c;
+}

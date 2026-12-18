@@ -1,0 +1,2848 @@
+{
+ "extractedAt": "2026-12-05T09:01:30.716Z",
+ "note": "Contract name -> Verticals code and Region, from the Antigravity billing vs payroll workbooks. Used only as suggestions.",
+ "rows": [
+  {
+   "name": "ABINBEV-MYS-MAINT UTILITY",
+   "vertical": "IAM-South-KA-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Jan-26"
+  },
+  {
+   "name": "AIS(Asahi  india Glass Limited-Sriperumbadur)",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "AKASH GANGA-PLL- Res-Utility",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Conve"
+  },
+  {
+   "name": "AKASH GANGA-PLL- Resi-Utility",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "AL UNIT 1 - LCV",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Jan-26"
+  },
+  {
+   "name": "AL UNIT 1 - OHE",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Jan-26"
+  },
+  {
+   "name": "AL UNIT 1 - OHT",
+   "vertical": "IAM",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "IAM-TN"
+  },
+  {
+   "name": "AL UNIT 2 - PHOENIX",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Jan-26"
+  },
+  {
+   "name": "AL UNIT 2 - PROCESS",
+   "vertical": "IAM",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "IAM-TN"
+  },
+  {
+   "name": "AL UNIT 2 - PROCESS & HK",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "AL UNIT 2 - WELD",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Jan-26"
+  },
+  {
+   "name": "AL-ENR-FOUNDRY-MAINT PEM",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "AL-ENR-FOUNDRY-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "AL-ENR-FOUNDRY-STAFFING-PROD",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "AL-ENR-Maint-PEM-W/MC&CONVEYOR",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "AL-HOSUR-UNIT 1-LCV-MAINT PEM",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "AL-HOSUR-UNIT 1-OHE-MAINT PEM",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "AL-HOSUR-UNIT 2-PHOENIX-MAINT PEM",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "AL-HOSUR-UNIT 2-PROCESS-MAINT PEM",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "AL-HOSUR-UNIT 2-WELD-MAINT PEM",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "AL-SPR-FOUNDRY-MAINT PEM",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "AL-SPR-FOUNDRY-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-2025"
+  },
+  {
+   "name": "AL-SPR-FOUNDRY-MAINT UTILITY HK",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "AL-SPR-FOUNDRY-STAFFING-LATHE",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "Amazon INDIALAND TECH PARK-CBE- COM-HK",
+   "vertical": "RESCOM-COM-TN 02",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "ANAJAN-GPD-IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Jan-26"
+  },
+  {
+   "name": "ANJAN DRUG - ALATHUR",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "ANJAN DRUG - GMD - HK",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "ANJAN-ALATHUR-IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "ANJAN-GPD-IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "AREL-AZURE-SAN- Res-Utility(TECH)",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "AREL-AZURE-SAN- Resi-IFM(HK)",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Feb-26 (2) Withoutsite"
+  },
+  {
+   "name": "AREL-AZURE-SAN- Resi-Utility(TECH)",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "ARTISTICA-SHO- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "ARTISTICA-SHO- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "ASAHI-SPR-IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "ASHAI-SPR-IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "July-25"
+  },
+  {
+   "name": "ASM Technology",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "AVM-VAD- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "AVM-VAD- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "BAGMANE RIO-BAGMANE Resi-Utility",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "BANYAN-ALA- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "BANYAN-ALA- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "BAY VIEW-CGL- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Feb-26 (2) Withoutsite"
+  },
+  {
+   "name": "BELLA VISTA-IYY- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "BELLA VISTA-IYY- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "BLOOMINGADALE-PAM- Res-Utility",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "BLOOMINGADALE-PAM- Resi-Utility",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "CAT-TRL-AETM-MAINT PEM",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CAT-TRL-WELD PROD",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CATERPILLAR",
+   "vertical": "IAM",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "IAM-TN"
+  },
+  {
+   "name": "CELLESTIAL - HK",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "CELLESTIAL - TECH",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "CELLESTIAL-KBAKKAM-HK",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CELLESTIAL-KBAKKAM-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CG ARISTO-ALA- Res-Utility",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "July-26"
+  },
+  {
+   "name": "CG ARISTO-ALA- Resi-Utility",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "CG ZENITH-MED- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "CG ZENITH-MED- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "CLOUD GRAZE-KKN- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Conve"
+  },
+  {
+   "name": "CLOUD GRAZE-KKN- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "CLOVER BY THE RIVER-KTPM- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "CLOVER BY THE RIVER-KTPM- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "COCACOLA",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "COCACOLA-PUNE-Maint-Utility",
+   "vertical": "CT00138/2026",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "June-26"
+  },
+  {
+   "name": "COCACOLA-SAU-Maint-Utility",
+   "vertical": "CT00140/2026",
+   "region": "GJ",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "June-26"
+  },
+  {
+   "name": "COCACOLA-VVEDU-IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "COSMO CITY-PDP- Res-HK",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "COSMO CITY-PDP- Res-Utility",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "COSMO CITY-PDP- Resi-HK",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "COSMO CITY-PDP- Resi-Utility",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "CUMI-MM - BOILER",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "CUMI-MM - ELETRICAL TECHNICIAN",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "CUMI-MM - FITTER & WELDER",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "CUMI-MM - PRODUCTION SUPPORT",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "CUMI-MMN-O&M BOILER",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMI-MMN-STAFFING-ELEC",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMI-MMN-STAFFING-FITTER & WELDER",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMI-MMN-STAFFING-PROD",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMI-SPR - FITTER",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "CUMI-SPR-O&M BOILER",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "CUMI-SPR-STAFFING-FITTER",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "CUMI-SPR(O AND M) - BOILER",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "CUMI-TVT",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "CUMI-TVT-IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMMINS - CPG",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "CUMMINS - KOTHRUD - CTCI",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "CUMMINS - KOTHRUD - PSBU",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "CUMMINS - KOTHRUD - PSBU & EBU TEST CELL",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "CUMMINS - O&M",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "CUMMINS - ZERO PLANT",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "CUMMINS-KOTH-CTCI-1-Maint-Utility",
+   "vertical": "CT00080/2022",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "CUMMINS-KOTH-CTCI-2-Maint-Utility",
+   "vertical": "CT00081/2022",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "CUMMINS-KOTH-EBU-TEST-Maint-Utility",
+   "vertical": "CT00082/2022",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "CUMMINS-KOTH-PSBU-Maint-Utility",
+   "vertical": "CT00084/2022",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "CUMMINS-KOTH-PSBU-TEST-Maint-Utility",
+   "vertical": "CT00083/2022",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "CUMMINS-KOTHRUD-CTCI-1-MAINT UTILIT",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "July-25"
+  },
+  {
+   "name": "CUMMINS-KOTHRUD-CTCI-1-MAINT UTILITY",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMMINS-KOTHRUD-CTCI-2-MAINT UTILITY",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "May-25"
+  },
+  {
+   "name": "CUMMINS-KOTHRUD-CTCI-2-Maint-Utilit",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "July-25"
+  },
+  {
+   "name": "CUMMINS-KOTHRUD-CTCI-2-Maint-Utility",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMMINS-KOTHRUD-EBU-TEST-MAINT UTILITY",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMMINS-KOTHRUD-PSBU-MAINT UTILITY",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMMINS-KOTHRUD-PSBU-TEST-MAINT UTI",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "July-25"
+  },
+  {
+   "name": "CUMMINS-KOTHRUD-PSBU-TEST-MAINT UTILITY",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMMINS-PLLD-CPG-Maint-Utility",
+   "vertical": "CT00099/2024",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "CUMMINS-PLLD-MAINT UTILITY",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-2025"
+  },
+  {
+   "name": "CUMMINS-PLLD-MAINT UTILITY (CPG)",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMMINS-PLLD-MAINT UTILITY(CPG)",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "May-25"
+  },
+  {
+   "name": "CUMMINS-PLLD-PHP-MAINT PEM-ELEC",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "May-25"
+  },
+  {
+   "name": "CUMMINS-PLLD-PHP-MAINT PEM-ELECT.",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMMINS-PLLD-PHP-MAINT PEM-MECH",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMMINS-PLLD-PHP-MAINT PEM-O&M",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "CUMMINS-PLLD-PHP-MAINT PEM-ZERO",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "CUMMINS-PLLD-PHP-Maint-PEM Elec",
+   "vertical": "CT00073/2022",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "CUMMINS-PLLD-PHP-Maint-PEM Mech",
+   "vertical": "CT00072/2022",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "CUMMINS-PLLD-PHP-Maint-Utility O&M",
+   "vertical": "CT00074/2022",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "DAC-HEAD OFFICE-TBM- Resi-HK",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Feb-26 (2) Withoutsite"
+  },
+  {
+   "name": "Diamond & Crystal-NVU- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "DOOSAN - QC",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "DOOSAN BOBCAT - O&M",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "DOOSAN-GMD-STAFFING-IFM-PROD EQUIP",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "DOOSAN-GMD-STAFFING-QC",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "DOW - SPR - IFM Utility",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "DOW - SPR - Staffing - Projects",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "DOW CHEMICALS - O&M",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "DOW CHEMICALS - PSE",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "DRA Skylantis-SHO-Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "DRA TRINITY-THO-Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "ELNET-TRMN - Staffing - BMS",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "ELNET-TRMN - Staffing - Shift Engineers",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "ELNET(A/C)/ELE - SHIFT ENGINEER",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "EMERSON",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "Emerson - OMR - Staffing",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "EMERSON PROCESS MANAGEMENT",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "EMERSON-PUNE-MAINT PEM",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "EMERSON-PUNE-Maint-PEM",
+   "vertical": "CT00107/2025",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "ESTANCIA-POTI- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "ESTANCIA-POTI- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "FAIRMONT-GDY- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "FAIRMONT-GDY- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "FANTASTIC URBAN TREE-VAN- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "FANTASTIC URBAN TREE-VAN- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "FL Smidth",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "Flex DTA",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "Flex SEZ",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "Flex-SVC-DTA-Maint utility",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "Flex-SVC-SEZ-Maint utility",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "FLSMIDTH-AJJ-MAINT PEM",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "FOMRA HUES-IYY- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "FOMRA HUES-IYY- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "FORTUNE-KOV- Com-IFM",
+   "vertical": "RESCOM-COM-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "FORTUNE-KOV- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "FORTUNE-KOV- Resi-Staffing Lift OPE",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "GALLERIA-PV- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "GALLERIA-PV- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "GARDEN CITY ONE-FMS-THA- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "GARDEN CITY ONE-FMS-THA- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "GESTAMP - O&M",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "GESTAMP-SPR-IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "GOOD FORTUNE-PER- Res-Utility",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "GOOD FORTUNE-PER- Resi-Utility",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "GOODWOOD-TEY- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "GOODWOOD-TEY- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "GREENSVILLE-SHO- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "GREENSVILLE-SHO- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "HINDUJA - ENNORE - O&M",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "HINDUJA - ENNORE - PRODUCTION",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "HINDUJA - ENNORE - UTILITY",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "HINDUJA - SPR - LATHE",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "HINDUJA - SPR - O&M",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "HINDUJA - SPR (HK)",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "ICON-KOY- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "ICON-KOY- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "INDIALAND TECH PARK-CBE- COM-HK",
+   "vertical": "RESCOM-COM-TN 02",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "IRENE-MANP- Res-Utility",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "IRENE-MANP- Resi-Utility",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "IRIS COURT-CGL- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "JOHNSON ELE",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Jan-26"
+  },
+  {
+   "name": "JOHNSON ELE-PILLAIPAKKAM",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "JOHNSON ELE-POONTHAMALLAI",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "KADIMI TOOL MANUFACTURING",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "KADIMI-SPR-MAINT-PEM",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "KANCHI SCHOOLS",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "KANCHI-TBM-IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "L AND T -  Elect",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "L AND T -  PLUM",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "L&T-MPAKKAM-STAFFING-HVAC ELE",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "L&T-MPAKKAM-STAFFING-HVAC PLUM",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "L&T-MPAKKAM-TC4-Maint-Utility",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "L&T-WTC-ENA- Com-IFM",
+   "vertical": "RESCOM-COM-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "L&T-WTC-ENA- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "LUCAS TVS",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "LUCAS TVS - HK",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "LUCAS TVS - PADI -HK",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "LUCAS TVS - PADI -Maint Utility",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "MAHINDRA WC-SENG- Com-IFM",
+   "vertical": "RESCOM-COM-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "MAHINDRA WC-SENG- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "MAPLETON-NVU- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "MAPLETON-NVU-Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "Maruti Suzuki India Ltd",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Jan-26"
+  },
+  {
+   "name": "MMC - SANTHOME - HK",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "MMC INFOTECH",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "MRF -APL",
+   "vertical": "IAM-South-TN-1",
+   "region": "TS",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Jan-26"
+  },
+  {
+   "name": "MRF Dahej",
+   "vertical": "IAM-West",
+   "region": "GJ",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "MRF-AKP-Maint-PEM",
+   "vertical": "IAM-South-TN-1",
+   "region": "TS",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "MRF-DGFJ-Maint-PEM",
+   "vertical": "CT00126/2026",
+   "region": "GJ",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "June-26"
+  },
+  {
+   "name": "MSIL-BHRJ-Maint-Utility",
+   "vertical": "CT00109/2025",
+   "region": "GJ",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "NORDEX - TRL -MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "NORDEX INDIA",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "OBEROI",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "OBEROI - PV - IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "OCEANIQUE-ECR- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "OCEANIQUE-ECR- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "OPALINE-ECR- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "OPALINE-ECR-Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "ORCHARDS-VAD- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "ORCHARDS-VAD- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "Orchids Spring-KTPM-Others HK",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "PAC-KAEC-HMMME-HK-Tech Cleaning",
+   "vertical": "CT00135/2026",
+   "region": "SAUDI",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Sep-26 (2)"
+  },
+  {
+   "name": "PALLAGIO-THO- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "PALLAGIO-THO- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "PALM GROVE-CHE- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "PANCHASHEEL-AMB- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "PANCHASHEEL-AMB- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "PBEL CITY-KEL- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "PBEL CITY-KEL- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "PENNINSULA-MANP-Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "PHARMAZELL",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "PHARMAZELL - TBM - IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "PIAGGIO - 2 WHEELER - CONVEYOR",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "PIAGGIO - 2 WHEELER - REPAIRS",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "PIAGGIO - 3 WHEELER",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "PIAGGIO-BRMT-2W-HK-Tech Cleaning",
+   "vertical": "CT00116/2025",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "June-26"
+  },
+  {
+   "name": "PIAGGIO-BRMT-2W-Maint-PEM Conveyor",
+   "vertical": "CT00038/2020",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "PIAGGIO-BRMT-2W-Maint-PEM Repairs",
+   "vertical": "CT00039/2020",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "PIAGGIO-BRMT-3 WHEELER",
+   "vertical": "CT00040/2020",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "June-26"
+  },
+  {
+   "name": "PIAGGIO-BRMT-3HK-TECH CLEANING",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-2025"
+  },
+  {
+   "name": "PIAGGIO-BRMT-3W-Maint-PEM",
+   "vertical": "CT00040/2020",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "PUNE Correction Oct26"
+  },
+  {
+   "name": "PIAGGIO-BRMT-3WH-MAINTENANCE",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "May-25"
+  },
+  {
+   "name": "PIAGGIO-BRMT-3WH-PEM-MAINT",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "PIAGGIO-BRMT-HK-TECH CLEANING",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "PIAGGIO-BRMT-VESPA-MAINT PEM-CONVEY",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "PIAGGIO-BRMT-VESPA-MAINT PEM-CONVEYOR",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "May-25"
+  },
+  {
+   "name": "PIAGGIO-BRMT-VESPA-MAINT PEM-REPAIR",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "PIAGGIO-BRMT-VESPA-MAINT PEM-REPAIRS",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "May-25"
+  },
+  {
+   "name": "PINNACLE-ADA- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "PLATINA-POR- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "PLATINA-POR- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "PPG ASIAN",
+   "vertical": "IAM",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "IAM-TN"
+  },
+  {
+   "name": "PPG-SPR-MAINT UTILITY",
+   "vertical": "IAM-South-TN-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Jan-26"
+  },
+  {
+   "name": "PVR-NUN- Com-Utility",
+   "vertical": "RESCOM-COM-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "PVR-NUN- Resi-Utility",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "RANE",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "RANE - STP",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "RANE-GI-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "RANE-GI-MAINT UTILITY-STP",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "RANI MEYYAMMAI-MS- Res-IFM",
+   "vertical": "RESCOM-COM-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "RANI MEYYAMMAI-MS- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "RE - VALLAM - STAFFING -DISPATCH",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "RE - VALLAM -MAINT PEM",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "RE -VALLAM - MAINT UTILITY (WH)",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "RE-ORGM-MAINT PEM-PS 1",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "RE-ORGM-MAINT PEM-PS 2",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "RE-ORGM-STAFFING-FABRICATION",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "RE-ORGM-STAFFING-PLUMBER",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "RE-ORGM-STAFFING-RO PLANT",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "REFLECTION-ECR- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "REFLECTION-ECR- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "REGENCY RAHEJA -RAP- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "REGENCY RAHEJA -RAP- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "RESIDENCY EMBASSY -PER- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "RESIDENCY EMBASSY -PER- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "RIBBON WALK-MBKM- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "RIBBON WALK-MBKM- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "RISINGTON-OMR- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "ROYAL ENFIELD - DISPATCH",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "ROYAL ENFIELD - FABRICATION",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "ROYAL ENFIELD - ORAGADAM - ADMIN PLUMBER",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "ROYAL ENFIELD - ORAGADAM - PS1 TECH",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "ROYAL ENFIELD - ORAGADAM - PS2 TECH",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "ROYAL ENFIELD - ORAGADAM - RO PLANT",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "ROYAL ENFIELD - VALLAM",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "ROYAL ENFIELD - WH",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "RV FORMS-GDY-STAFFING-CNC OP",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "SALCOMP SMIPL - 1",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "SALCOMP SMIPL - 3",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "SALCOMP STIPL - 1",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "SALCOMP STIPL - 2",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "SALCOMP STIPL - 3",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "SALCOMP STIPL - 5",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "SALCOMP-SPR-SMIPL-1-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "SALCOMP-SPR-SMIPL-3-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "SALCOMP-SPR-STIPL-1-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "SALCOMP-SPR-STIPL-2-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "SALCOMP-SPR-STIPL-3-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "SALCOMP-SPR-STIPL-5-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "SAPPHIRE-SHO- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "SAPPHIRE-SHO- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "SAVOYE-SHO- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "SAVOYE-SHO- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "SCHINDLER - ELE 1&2",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "SCHINDLER - MQE",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "SCHINDLER - O&M - FMS",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "SCHINDLER - O&M R&D",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "SCHINDLER - OCC PALWAL",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "SCHINDLER - SU &BSU",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "SCHINDLER-CHAKAN-MAINT UTILITY-CSS",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "SCHINDLER-CHAKAN-MAINT UTILITY-ELEC",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "SCHINDLER-CHAKAN-MAINT UTILITY-ELEC 1&2",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "May-25"
+  },
+  {
+   "name": "SCHINDLER-CHAKAN-MAINT UTILITY-MQE",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "SCHINDLER-CHAKAN-MAINT UTILITY-O&M",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "SCHINDLER-CHAKAN-MAINT UTILITY-OCC",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "SCHINDLER-CHAKAN-MAINT UTILITY-R&D",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "SCHINDLER-CHAKAN-MAINT UTILITY-SU&B",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "SCHINDLER-CHAKAN-MAINT UTILITY-SU&BSU",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "May-25"
+  },
+  {
+   "name": "SFL-GPD-MAINT PEM",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "SHANTI GULMOHAR-RAP- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "SHANTI GULMOHAR-RAP- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "SHANTINIKETAN-ADKM- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "SHANTINIKETAN-ADKM- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "SIGNATURE-MAD- Res-Utility FMS",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "SIGNATURE-MAD- Res-Utility STP",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "SIGNATURE-MAD- Resi-Staffing APM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "SIGNATURE-MAD- Resi-Utility FMS",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "SIGNATURE-MAD- Resi-Utility STP",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "SINCERE SYNDICATION-TNAG- Res-HK",
+   "vertical": "RESCOM-COM-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "SINCERE SYNDICATION-TNAG- Resi-HK",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "SKY CITY-AMB- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Conve"
+  },
+  {
+   "name": "SKY CITY-AMB- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "SMG",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "SMG-BHRJ-MAINT UTILITY",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "SMG-BHRJ-MAINT UTILITY Paint shop",
+   "vertical": "IAM-West",
+   "region": "GJ",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "SPR MYSORE",
+   "vertical": "IAM",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "IAM-TN"
+  },
+  {
+   "name": "STAFFORD-TMVL- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "STAFFORD-TMVL- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "STAHL - FITTER",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "STAHL - HK",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "STAHL - R&D EXECUTIVE",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "STAHL - STORE",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "STAHL-CJ - Staffing-FITTER",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "STAHL-CJ-HK",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "STAHL-CJ-Staffing-R&D",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "STAHL-CJ-Staffing-STORES",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "Sundaram Calyton",
+   "vertical": "IAM-South-KA-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-2025"
+  },
+  {
+   "name": "SUNDRAM FASTENERS",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "SuryaTej-SHO-Com-Staffing",
+   "vertical": "RESCOM-COM-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "TABLETS - O&M",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "TABLETS-TNP-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "TAJCOROMENDAL -TLM-IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "TAKARAF - ALWARPET - IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "TAKRAF",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "TCI INDIA-ADA- Res-HK",
+   "vertical": "RESCOM-COM-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "TCI INDIA-ADA- Resi-HK",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "TEMPLE BAY-KOV- Com-Staffing Labour",
+   "vertical": "RESCOM-COM-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "TEMPLE BAY-KOV- Com-Utility FMS",
+   "vertical": "RESCOM-COM-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "TEMPLE BAY-KOV- Resi-IFM Labour",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "TEMPLE BAY-KOV- Resi-Utility FMS",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "THE ACE-PRGD- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "THE ACE-PRGD- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "THE ADDRESS-SHO- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "THE ADDRESS-SHO- Resi-IFM",
+   "vertical": "RESI-SOUTH-PINNACLE-TN 2",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "THE ATRIUM-TYMR- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "THE ATRIUM-TYMR- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "THE PRIDE-RADIANCE  Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "TI - VOLT",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "TI CYCLES - HK",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "TI CYCLES - TECH",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "TI CYCLES NEW",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "TI CYCLES-AMB-HK",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "TI CYCLES-AMB-IFM PROD EQUIP",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "TI VOLT PRODUCTION",
+   "vertical": "TSS-2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "vimal"
+  },
+  {
+   "name": "TI VOLT-AMB-IFM PROD EQUIP",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "TI VOLT-AMB-STAFFING-PROD",
+   "vertical": "IND-SOUTH-TSS-TN 2",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "TRAYEE",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "TRAYEE - SANTHOME - HK",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "TRIDENT - FMS",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "TRIDENT-TLM-IFM UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "TRIUMPH - FMS",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "TRIUMPH-MMNK-HK",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "TVS GREEN ENCLAVE-NUN- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Feb-26"
+  },
+  {
+   "name": "TVS INDEON",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "TVS INDEON-GPD-MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "Villa96-ECR- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "VOLKSWAGEN - FMS",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "VOLKSWAGEN - PROJECT",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "VOLKSWAGEN UNIT - 2",
+   "vertical": "IAM",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Pune"
+  },
+  {
+   "name": "VW-CHAKAN-STAFFING-PROJ",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "VW-CHAKAN-STAFFING-PROJECT",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "May-25"
+  },
+  {
+   "name": "VW-CHAKAN-UNIT 1-MAINT UTILITY",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "VW-CHAKAN-UNIT 2-MAINT UTILITY",
+   "vertical": "IAM-West",
+   "region": "MH",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "September-25"
+  },
+  {
+   "name": "WHEELS - PADI - O&M BOILER",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Mar-26"
+  },
+  {
+   "name": "WHEELS-PADI-Bir",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Uday"
+  },
+  {
+   "name": "YAMAHA - VALLAM - MAINT PEM",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "YAMAHA - VALLAM - MAINT UTILITY",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "June-25"
+  },
+  {
+   "name": "YAMAHA - VALLAM - STAFFING - AL SHOP",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "YAMAHA - VALLAM - STAFFING - FE",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "YAMAHA - VALLAM - STAFFING-CASTING",
+   "vertical": "IND-SOUTH-TSS-TN 1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "Oct-2025"
+  },
+  {
+   "name": "YAMAHA MOTOR - PM",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "YAMAHA MOTOR - PS - AL SHOP",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "YAMAHA MOTOR - PS - FE",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "YAMAHA MOTOR - UTILITY",
+   "vertical": "TSS-1",
+   "region": "TN",
+   "source": "Billing vs payroll FY 2026-27 (consolidated)",
+   "sheet": "April-25"
+  },
+  {
+   "name": "YS ENCLAVE-VIR- Res-IFM",
+   "vertical": "RESCOM-RES-TN 01",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "YS ENCLAVE-VIR- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  },
+  {
+   "name": "ZONASHA IT-BLR- Com-IFM",
+   "vertical": "RESCOM-COM-KA 01",
+   "region": "KA",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "Oct-26"
+  },
+  {
+   "name": "ZONASHA IT-BLR- Resi-IFM",
+   "vertical": "RESI-SOUTH-APEX-TN 1",
+   "region": "TN",
+   "source": "Residential billing vs payroll FY 2026-27",
+   "sheet": "March-26"
+  }
+ ]
+}

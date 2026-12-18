@@ -1,0 +1,71 @@
+# Build, test and deploy Uniforms Inventory to Azure Static Web Apps (FREE plan) on every push to main.
+# Frontend: dist/ (static). API: api/ (managed Azure Functions, Node 20) running the same Express code as server/.
+# Sign-in: the preconfigured Microsoft Entra ID provider (/.auth/login/aad); the API lets in only e-mails in Users.
+#
+# Repository secrets (Settings > Secrets and variables > Actions):
+#   AZURE_STATIC_WEB_APPS_API_TOKEN   deployment token of the Static Web App (Azure portal > the app > Manage deployment token)
+# Required SWA Application Settings:
+#   STORAGE=sharepoint, SP_HOST, SP_SITE_PATH, SP_LIBRARY
+#   AUTH_MODE=swa, BOOTSTRAP_ADMIN_EMAILS (comma-separated initial Admin emails)
+#   AZURE_TENANT_ID, AZURE_CLIENT_ID, AZURE_CLIENT_SECRET (SWA Managed Functions do not support Managed Identity)
+#   MAIL_PROVIDER=graph (or outbox), MAIL_SENDER, APP_URL, JOB_KEY (min 16 chars)
+name: Deploy to Azure Static Web Apps
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  build-test-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install
+        run: npm ci --no-audit --no-fund
+
+      - name: Typecheck
+        run: npx tsc --noEmit
+
+      - name: Build web app
+        run: npm run build
+
+      - name: Tests (unit, migration, API, SharePoint mock)
+        run: npm test
+        env:
+          TZ: UTC # proves dates do not depend on the runner's time zone
+
+      - name: Prepare API (copy server code into api/, check Free plan config)
+        run: |
+          node scripts/build-api.mjs
+          cd api && npm install --omit=dev --no-audit --no-fund
+
+      - name: Check Free plan app size (250 MB limit)
+        run: |
+          total=$(du -sm dist api | awk '{s+=$1} END {print s}')
+          echo "dist + api = ${total} MB (Free plan limit 250 MB)"
+          test "$total" -lt 240
+
+      - name: Deploy
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
+          action: upload
+          app_location: dist
+          api_location: api
+          output_location: ''
+          skip_app_build: true
+          skip_api_build: true

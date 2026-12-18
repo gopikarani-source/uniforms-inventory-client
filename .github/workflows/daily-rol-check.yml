@@ -1,0 +1,27 @@
+# Daily 08:00 IST job: daily backup + reorder (ROL) check (+ the digest mail when it is switched on in Settings).
+# Static Web Apps managed Functions have no timer triggers, so GitHub calls the protected job endpoint.
+# The endpoint does the ROL check once per IST day, so a late or repeated run does no harm.
+#
+# Repository secrets:
+#   APP_URL   the app address, for example https://uniforms.example.com (no trailing slash)
+#   JOB_KEY   the same value as the JOB_KEY app setting of the Static Web App (at least 16 characters)
+name: Daily reorder check (08:00 IST)
+
+on:
+  schedule:
+    - cron: '30 2 * * *' # 02:30 UTC = 08:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rol-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call the job endpoint
+        run: |
+          curl --fail-with-body -sS --retry 3 --retry-delay 20 -X POST "$APP_URL/api/jobs/daily" -H "x-job-key: $JOB_KEY" -H "content-length: 0"
+        env:
+          APP_URL: ${{ secrets.APP_URL }}
+          JOB_KEY: ${{ secrets.JOB_KEY }}

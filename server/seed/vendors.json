@@ -1,0 +1,65 @@
+[
+ {
+  "id": "V01",
+  "name": "Apex Clothing",
+  "contact": "",
+  "phone": "",
+  "email": "",
+  "gst": "",
+  "active": true
+ },
+ {
+  "id": "V02",
+  "name": "Apex Enterprises",
+  "contact": "",
+  "phone": "",
+  "email": "",
+  "gst": "",
+  "active": true
+ },
+ {
+  "id": "V03",
+  "name": "Bright Enterprises",
+  "contact": "",
+  "phone": "",
+  "email": "",
+  "gst": "",
+  "active": true
+ },
+ {
+  "id": "V04",
+  "name": "RM Fabrics",
+  "contact": "",
+  "phone": "",
+  "email": "",
+  "gst": "",
+  "active": true
+ },
+ {
+  "id": "V05",
+  "name": "Sarvam Safety Equipments",
+  "contact": "",
+  "phone": "",
+  "email": "",
+  "gst": "",
+  "active": true
+ },
+ {
+  "id": "V06",
+  "name": "Safe Secure Safety Equipment",
+  "contact": "",
+  "phone": "",
+  "email": "",
+  "gst": "",
+  "active": true
+ },
+ {
+  "id": "V07",
+  "name": "Capding ID Card",
+  "contact": "",
+  "phone": "",
+  "email": "",
+  "gst": "",
+  "active": true
+ }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "Uniforms Inventory",
+  "short_name": "Uniforms",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fb",
+  "theme_color": "#1c2434",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

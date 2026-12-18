@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "S001",
+  "name": "The Ace",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S002",
+  "name": "Adroit Artistica Apartment Owners Association",
+  "siteManager": "Rakesh",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S003",
+  "name": "Alliance Galleria",
+  "siteManager": "Prakash",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S004",
+  "name": "Altis Oceanique Owners Association",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S005",
+  "name": "Anjan Drugs - Alathur",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S006",
+  "name": "Anjan Drugs - Gummidipoondi",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S007",
+  "name": "Appaswamy Azure - Pattinapakkam",
+  "siteManager": "Dhanasekar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S008",
+  "name": "Appaswamy Banyan House",
+  "siteManager": "Nareshkumar L",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S009",
+  "name": "Appaswamy Bloomingdale Apartment Owners Association",
+  "siteManager": "Prakash",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S010",
+  "name": "Appaswamy Clover by the River",
+  "siteManager": "Dhanasekar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S011",
+  "name": "Appaswamy Mapleton - Pallikaranai",
+  "siteManager": "Rakesh",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S012",
+  "name": "Appaswamy Orchards",
+  "siteManager": "Prakash",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S013",
+  "name": "Appaswamy Platina",
+  "siteManager": "Prakash",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S014",
+  "name": "Appaswamy Real Estate Ltd",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S015",
+  "name": "Asahi",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S016",
+  "name": "Ashish Glass Pvt Ltd",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S017",
+  "name": "Ashok Leyland - Ennore",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S018",
+  "name": "Ashok Leyland - Hosur",
+  "siteManager": "Mohan",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S019",
+  "name": "Ashok Leyland - SPR",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S020",
+  "name": "Assent TL",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S021",
+  "name": "ATC - Bangalore",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S022",
+  "name": "Aturim Apartment",
+  "siteManager": "Prakash",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S023",
+  "name": "AVM Asta",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S024",
+  "name": "Azure The Oceanic",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S025",
+  "name": "Baashyam Cloud",
+  "siteManager": "Dhanasekar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S026",
+  "name": "Balaji Karunanidhi Facility Maintenance",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S027",
+  "name": "Bayview",
+  "siteManager": "Nareshkumar L",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S028",
+  "name": "Casagrand - Karapakkam",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S029",
+  "name": "Casagrand Aristo - Alandur",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S030",
+  "name": "Casagrand Irene - Manapakkam",
+  "siteManager": "Manodeepan",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S031",
+  "name": "Casagrand Pallagio",
+  "siteManager": "Rakesh",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S032",
+  "name": "Casagrand Savoye",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S033",
+  "name": "Casagrand Zenith",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S034",
+  "name": "Caterpillar - Casting and Welding",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S035",
+  "name": "Caterpillar India - Tiruvallur",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S036",
+  "name": "Celestial",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S037",
+  "name": "Coca-Cola (Hindustan Coca-Cola Beverages)",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S038",
+  "name": "Cosmo City",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S039",
+  "name": "CUMI - Maraimalai Nagar",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S040",
+  "name": "CUMI - SPR",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S041",
+  "name": "CUMI - Tiruvottiyur",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S042",
+  "name": "DAC Developers Pvt Ltd",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S043",
+  "name": "DLF Garden City",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S044",
+  "name": "DLF - G Cone",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S045",
+  "name": "Doosan Bobcat India Pvt Ltd",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S046",
+  "name": "Dow Chemical Pvt Ltd",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S047",
+  "name": "Elnet Software - Thiruvanmiyur",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S048",
+  "name": "Elnet Technologies - Taramani",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S049",
+  "name": "Embassy Residency - Perumbakkam",
+  "siteManager": "Karthikeyan",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S050",
+  "name": "Emerson Process Management",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S051",
+  "name": "Estancia Towers - Guduvanchery",
+  "siteManager": "Prakash",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S052",
+  "name": "Fantastic by Urban Tree",
+  "siteManager": "Prakash",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S053",
+  "name": "Flextronics",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S054",
+  "name": "FLSmidth",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S055",
+  "name": "Forma House",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S056",
+  "name": "Fortune Tower",
+  "siteManager": "Dhanasekar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S057",
+  "name": "Gardiner",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S058",
+  "name": "Gestamp Automotive",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S059",
+  "name": "Godrej Palm Grove",
+  "siteManager": "Prakash",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S060",
+  "name": "Goodwood Residency - Teynampet",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S061",
+  "name": "Greensville",
+  "siteManager": "Prakash",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S062",
+  "name": "GRT Hotels - Temple Bay",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S063",
+  "name": "Heritage RSL Talkies - Pannaiyur",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S064",
+  "name": "Hinduja Foundries - Ennore",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S065",
+  "name": "Hinduja Foundries - SPR",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S066",
+  "name": "HLP",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S067",
+  "name": "Hyundai Motors - Saudi",
+  "siteManager": "Vimal",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S068",
+  "name": "India Yamaha Motor Pvt Ltd",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S069",
+  "name": "Isochen Safety Pvt Ltd",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S070",
+  "name": "Johnson - Poonamallee",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S071",
+  "name": "Kadimi",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S072",
+  "name": "KG Goodwill",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S073",
+  "name": "KG Pinnacle",
+  "siteManager": "Manodeepan",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S074",
+  "name": "KG Signature City Owners Residents",
+  "siteManager": "Prakash",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S075",
+  "name": "Kochar Panchsheel Apartment",
+  "siteManager": "Rakesh",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S076",
+  "name": "L&T - Kanchipuram",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S077",
+  "name": "L&T - Manapakkam",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S078",
+  "name": "L&T - Ramapuram",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S079",
+  "name": "L&T - Water Technology Centre",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S080",
+  "name": "Mahindra City",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S081",
+  "name": "Mahle",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S082",
+  "name": "MMC",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S083",
+  "name": "MRF - Hyderabad",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S084",
+  "name": "Nerolac",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S085",
+  "name": "Nordex",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S086",
+  "name": "Oberoi Flight Services - Pallavaram",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S087",
+  "name": "Olympia Reflection",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S088",
+  "name": "Olympia Sequel Emerald - Navalur",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S089",
+  "name": "Pasion Cloud Residency",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S090",
+  "name": "PBEL City",
+  "siteManager": "Rakesh",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S091",
+  "name": "PPG Asian Paints Pvt Ltd",
+  "siteManager": "Mohan",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S092",
+  "name": "Prestige Bella Vista",
+  "siteManager": "Nareshkumar L",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S093",
+  "name": "Radiance Icon",
+  "siteManager": "Dhanasekar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S094",
+  "name": "Radiance Sapphire",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S095",
+  "name": "Raheja Regency",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S096",
+  "name": "Rane Automotive Pvt Ltd",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S097",
+  "name": "Rani Meyyammai Hostel",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S098",
+  "name": "Royal Enfield - Oragadam",
+  "siteManager": "Vimal",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S099",
+  "name": "Sai Smith",
+  "siteManager": "Vimal",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S100",
+  "name": "Salcomp Technologies - SPR",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S101",
+  "name": "Shantiniketan Apartment",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S102",
+  "name": "Sineene Syndication",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S103",
+  "name": "Sky City Apartment Owners Association",
+  "siteManager": "Manodeepan",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S104",
+  "name": "SMG",
+  "siteManager": "Deokar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S105",
+  "name": "SPR Distilleries Pvt Ltd",
+  "siteManager": "Mohan",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S106",
+  "name": "Sri Kanchi Mahaswami Vidya Mandir - Tambaram",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S107",
+  "name": "Stahl India Pvt Ltd",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S108",
+  "name": "Sundaram Fasteners Ltd",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S109",
+  "name": "Suzuki Motors - Gujarat",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S110",
+  "name": "Tablets India Ltd",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S111",
+  "name": "Taj Coromandel",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S112",
+  "name": "Takraf (P) Ltd",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S113",
+  "name": "TI Clean Mobility Pvt Ltd",
+  "siteManager": "Vimal",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S114",
+  "name": "TI Cycles of India",
+  "siteManager": "Serma Durai",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S115",
+  "name": "Triumph",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S116",
+  "name": "TVS Emerald Green Enclave",
+  "siteManager": "Rakesh",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S117",
+  "name": "TVS Lucas",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S118",
+  "name": "UPS",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S119",
+  "name": "VGN Fairmont",
+  "siteManager": "Dhanasekar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S120",
+  "name": "VGN Stafford",
+  "siteManager": "Karthikeyan",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S121",
+  "name": "Wheels India",
+  "siteManager": "Udaykumar",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S122",
+  "name": "YS Enclave",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S123",
+  "name": "ZF Wind Power - Coimbatore",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S124",
+  "name": "Zonasha IT - Bangalore",
+  "siteManager": "",
+  "city": "",
+  "contact": "",
+  "active": true
+ },
+ {
+  "id": "S125",
+  "name": "Head Office",
+  "siteManager": "Corporate",
+  "city": "",
+  "contact": "",
+  "active": true
+ }
+]

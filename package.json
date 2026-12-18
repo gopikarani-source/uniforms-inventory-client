@@ -1,0 +1,57 @@
+{
+  "name": "uniforms-inventory",
+  "version": "4.4.3",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,green \"node --watch server/index.js\" \"vite\"",
+    "prebuild": "npm run docs:index",
+    "build": "vite build && node scripts/write-build-info.mjs",
+    "build:api": "node scripts/build-api.mjs",
+    "start": "node server/index.js",
+    "setup": "npm install && npm run build",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "node scripts/unit-test.mjs",
+    "test:migration": "node scripts/migration-test.mjs",
+    "test:api": "node scripts/run-api-test.mjs",
+    "test:sharepoint": "node scripts/sharepoint-test.mjs",
+    "test": "npm run test:unit && npm run test:migration && npm run test:api && npm run test:sharepoint",
+    "docs:it-note": "node scripts/build-it-note.mjs",
+    "docs:index": "node scripts/build-index-md.js"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.14.1",
+    "@fontsource-variable/inter": "^5.3.0",
+    "@mantine/charts": "^8.3.18",
+    "@mantine/core": "^8.3.18",
+    "@mantine/dates": "^8.3.18",
+    "@mantine/hooks": "^8.3.18",
+    "@mantine/modals": "^8.3.18",
+    "@mantine/notifications": "^8.3.18",
+    "@tabler/icons-react": "^3.52.0",
+    "dayjs": "^1.11.23",
+    "exceljs": "^4.4.0",
+    "express": "^4.22.3",
+    "pdfkit": "^0.15.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6",
+    "recharts": "^2.15.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^10.0.7",
+    "docx": "^9.16.1",
+    "playwright-core": "^1.65.2",
+    "postcss": "^8.5.33",
+    "postcss-preset-mantine": "^1.18.0",
+    "postcss-simple-vars": "^7.0.1",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

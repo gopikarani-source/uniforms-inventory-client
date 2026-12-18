@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1c2434" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Uniforms Inventory</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Uniforms Inventory needs JavaScript. Open it through the app server (Start Uniforms.bat) or the hosted URL.</noscript>
+    <script>
+      if (window.location.protocol === 'file:') {
+        document.getElementById('root').innerHTML =
+          '<div style="max-width:600px;margin:48px auto;font-family:system-ui,sans-serif;padding:24px;border:1px solid #cbd5e1;border-radius:12px;line-height:1.6">' +
+          '<h2 style="margin:0 0 8px">Uniforms Inventory</h2>' +
+          '<p>This file is the app source and cannot be opened directly. Double-click <b>Start Uniforms.bat</b> in the app folder, then open <b>http://localhost:3000</b> in your browser, or use the hosted Azure URL.</p></div>';
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
